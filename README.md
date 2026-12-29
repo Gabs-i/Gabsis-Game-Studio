@@ -70,6 +70,8 @@ Deine Welten und Einstellungen liegen getrennt vom Spiel auf deinem PC. Bei Quad
 
 © 2026 Gabsis Game Studio. Lizenzen der verwendeten fremden Bausteine: [Quadrat-Land](Quadrat-Land/LIZENZEN.txt).
 
+Du darfst die Spiele kostenlos herunterladen und spielen. Verkaufen oder verändert wieder hochladen darfst du sie nicht. Für die fremden Bausteine gelten deren eigene Lizenzen.
+
 Quadrat-Land ist kein Produkt von Mojang oder Microsoft und steht in keiner Verbindung zu ihnen.
 
 ### Daten an Microsoft
