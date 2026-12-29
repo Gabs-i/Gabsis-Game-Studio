@@ -5,6 +5,7 @@ Hier gibt es meine Spiele für Windows zum Herunterladen. Sie sind kostenlos, un
 | Spiel | Version | Download |
 |---|---|---|
 | **Quadrat-Land** | 1.0.1 | [**Quadrat-Land.exe herunterladen**](https://github.com/Gabs-i/Gabsis-Game-Studio/raw/HEAD/Quadrat-Land/Quadrat-Land.exe) (7 MB) |
+| **Rowan: Under Two Moons** | 1.0 | [**Rowan-Under-Two-Moons.exe herunterladen**](https://github.com/Gabs-i/Gabsis-Game-Studio/releases/download/rowan-v1.0/Rowan-Under-Two-Moons.exe) (225 MB) |
 
 Neue Fassungen erscheinen hier nur, wenn es ein Update gibt.
 
@@ -15,6 +16,21 @@ Ein Sandbox-Spiel aus Blöcken in der österreichischen Natur. Du erkundest Wäl
 **Du brauchst:** Windows 10 oder 11 (64 Bit), am besten einen Gaming-PC.
 
 **Steuerung:** Mit `W` `A` `S` `D` gehst du, mit der Maus schaust du dich um. Linke Maustaste baut ab, rechte setzt. `Leertaste` springt, `E` öffnet das Inventar. Alles Weitere steht im Spiel.
+
+## Rowan: Under Two Moons
+
+Ein Fantasy-Abenteuer in feiner Pixeloptik. Als Ritter Rowan ziehst du mit deiner Begleiterin Mira durch ein großes Land mit Dörfern, Burgen und Schenken und bringst zehn gestohlene Lichter zum großen Baum zurück. Du spielst allein, Texte und Stimmen sind auf Englisch.
+
+![Rowan und Mira vor dem Lichterbaum](Rowan-Under-Two-Moons/bilder/01-Lichterbaum.png)
+
+| | |
+|---|---|
+| ![Rast am Feuer im Winterdorf](Rowan-Under-Two-Moons/bilder/02-Feuer-im-Winterdorf.png) | ![Ritt durch den Herbstwald](Rowan-Under-Two-Moons/bilder/03-Ritt-im-Herbstwald.png) |
+| ![Ritt durch die Steppe](Rowan-Under-Two-Moons/bilder/04-Ritt-durch-die-Steppe.png) | ![Blick auf eine ferne Burg bei Mondlicht](Rowan-Under-Two-Moons/bilder/05-Blick-in-die-Ferne.png) |
+
+**Du brauchst:** Windows 10 oder 11 (64 Bit), am besten einen Gaming-PC.
+
+**Steuerung:** Mit `W` `A` `S` `D` gehst du, mit der Maus schaust du dich um. Linke Maustaste schlägt, rechte hebt den Schild. `Umschalt` rennt, `Leertaste` springt, `E` redet und benutzt, `F` steigt aufs Pferd, `M` öffnet die Karte. Alles Weitere steht im Spiel.
 
 ## So startest du ein Spiel
 
