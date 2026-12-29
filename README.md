@@ -25,7 +25,7 @@ Ein Sandbox-Spiel aus Blöcken in der österreichischen Natur. Du erkundest Wäl
 
 ## Rowan: Under Two Moons
 
-Bilder aus dem Spiel. Der Download folgt.
+Ein Fantasy-Abenteuer in feiner Pixeloptik. Als Ritter Rowan ziehst du mit deiner Begleiterin Mira durch ein großes Land mit Dörfern, Burgen und Schenken und bringst zehn gestohlene Lichter zum großen Baum zurück. Du spielst allein, Texte und Stimmen sind auf Englisch. Der Download folgt.
 
 ![Rowan und Mira vor dem Lichterbaum](Rowan-Under-Two-Moons/bilder/01-Lichterbaum.png)
 
@@ -33,6 +33,10 @@ Bilder aus dem Spiel. Der Download folgt.
 |---|---|
 | ![Rast am Feuer im Winterdorf](Rowan-Under-Two-Moons/bilder/02-Feuer-im-Winterdorf.png) | ![Ritt durch den Herbstwald](Rowan-Under-Two-Moons/bilder/03-Ritt-im-Herbstwald.png) |
 | ![Ritt durch die Steppe](Rowan-Under-Two-Moons/bilder/04-Ritt-durch-die-Steppe.png) | ![Blick auf eine ferne Burg bei Mondlicht](Rowan-Under-Two-Moons/bilder/05-Blick-in-die-Ferne.png) |
+
+**Du brauchst:** Windows 10 oder 11 (64 Bit), am besten einen Gaming-PC.
+
+**Steuerung:** Mit `W` `A` `S` `D` gehst du, mit der Maus schaust du dich um. Linke Maustaste schlägt, rechte hebt den Schild. `Umschalt` rennt, `Leertaste` springt, `E` redet und benutzt, `F` steigt aufs Pferd, `M` öffnet die Karte. Alles Weitere steht im Spiel.
 
 ## So startest du ein Spiel
 
