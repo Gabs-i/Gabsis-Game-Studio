@@ -5,7 +5,6 @@ Hier gibt es meine Spiele für Windows zum Herunterladen. Sie sind kostenlos, un
 | Spiel | Version | Download |
 |---|---|---|
 | **Quadrat-Land** | 1.0.1 | [**Quadrat-Land.exe herunterladen**](https://github.com/Gabs-i/Gabsis-Game-Studio/raw/HEAD/Quadrat-Land/Quadrat-Land.exe) (7 MB) |
-| **Rowan: Under Two Moons** | 1.0 | [**Rowan-Under-Two-Moons.exe herunterladen**](https://github.com/Gabs-i/Gabsis-Game-Studio/releases/download/rowan-v1.0/Rowan-Under-Two-Moons.exe) (225 MB) |
 
 Neue Fassungen erscheinen hier nur, wenn es ein Update gibt.
 
@@ -13,13 +12,20 @@ Neue Fassungen erscheinen hier nur, wenn es ein Update gibt.
 
 Ein Sandbox-Spiel aus Blöcken in der österreichischen Natur. Du erkundest Wälder, Almen, Seen und Berge, baust dir ein Zuhause und triffst viele Tiere. Bis zu acht Leute können im selben Heimnetz gemeinsam spielen, wenn alle dieselbe Version haben.
 
+![Almhütte am Wald mit Blick auf die Berge](Quadrat-Land/bilder/almhuette-am-wald.jpg)
+
+| | | |
+|---|---|---|
+| ![Flusstal in den Bergen](Quadrat-Land/bilder/flusstal.jpg) | ![Schafe am Bergsee](Quadrat-Land/bilder/bergsee-mit-schafen.jpg) | ![Klarer Fluss im Wald](Quadrat-Land/bilder/klarer-fluss.jpg) |
+| ![Steinböcke am Fels](Quadrat-Land/bilder/steinboecke.jpg) | ![Tiere auf der Blumenwiese](Quadrat-Land/bilder/blumenwiese-mit-tieren.jpg) | ![Hirsch und Reh im Buchenwald](Quadrat-Land/bilder/rehe-im-buchenwald.jpg) |
+
 **Du brauchst:** Windows 10 oder 11 (64 Bit), am besten einen Gaming-PC.
 
 **Steuerung:** Mit `W` `A` `S` `D` gehst du, mit der Maus schaust du dich um. Linke Maustaste baut ab, rechte setzt. `Leertaste` springt, `E` öffnet das Inventar. Alles Weitere steht im Spiel.
 
 ## Rowan: Under Two Moons
 
-Ein Fantasy-Abenteuer in feiner Pixeloptik. Als Ritter Rowan ziehst du mit deiner Begleiterin Mira durch ein großes Land mit Dörfern, Burgen und Schenken und bringst zehn gestohlene Lichter zum großen Baum zurück. Du spielst allein, Texte und Stimmen sind auf Englisch.
+Ein Fantasy-Abenteuer in feiner Pixeloptik. Als Ritter Rowan ziehst du mit deiner Begleiterin Mira durch ein großes Land mit Dörfern, Burgen und Schenken und bringst zehn gestohlene Lichter zum großen Baum zurück. Du spielst allein, Texte und Stimmen sind auf Englisch. Der Download folgt.
 
 ![Rowan und Mira vor dem Lichterbaum](Rowan-Under-Two-Moons/bilder/01-Lichterbaum.png)
 
