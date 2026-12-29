@@ -1,0 +1,49 @@
+# Gabsis Game Studio
+
+Hier gibt es meine Spiele für Windows zum Herunterladen. Sie sind kostenlos, und du musst nichts installieren.
+
+| Spiel | Version | Download |
+|---|---|---|
+| **Quadrat-Land** | 1.0 | [**Quadrat-Land.exe herunterladen**](https://github.com/Gabs-i/Gabsis-Game-Studio/releases/download/quadrat-land-v1.0/Quadrat-Land.exe) (7 MB) |
+
+Neue Fassungen erscheinen hier nur, wenn es ein Update gibt. Ältere findest du unter [Releases](https://github.com/Gabs-i/Gabsis-Game-Studio/releases).
+
+## Quadrat-Land
+
+Ein Sandbox-Spiel aus Blöcken in der österreichischen Natur. Du erkundest Wälder, Almen, Seen und Berge, baust dir ein Zuhause und triffst viele Tiere. Bis zu acht Leute können im selben Heimnetz gemeinsam spielen, wenn alle dieselbe Version haben.
+
+**Du brauchst:** Windows 10 oder 11 (64 Bit), am besten einen Gaming-PC.
+
+**Steuerung:** Mit `W` `A` `S` `D` gehst du, mit der Maus schaust du dich um. Linke Maustaste baut ab, rechte setzt. `Leertaste` springt, `E` öffnet das Inventar. Alles Weitere steht im Spiel.
+
+## So startest du ein Spiel
+
+1. Lade die EXE über den Link oben herunter.
+2. Öffne sie mit einem Doppelklick.
+3. Fehlt auf deinem PC die kostenlose „WebView2-Laufzeit“ von Microsoft, bietet Quadrat-Land dir den Download an. Starte das Spiel danach noch einmal.
+
+### Wenn Windows warnt
+
+Beim ersten Start kann „Der Computer wurde durch Windows geschützt“ erscheinen. Das liegt daran, dass die Spiele keine gekaufte Signatur haben und Windows sie deshalb nicht kennt.
+
+1. Klick auf **Weitere Informationen**.
+2. Klick auf **Trotzdem ausführen**.
+
+Hält schon der Browser den Download zurück, öffne die Liste der Downloads und wähle dort **Beibehalten**.
+
+Mach das nur, wenn du die Datei von dieser Seite hier geladen hast.
+
+## Update holen, ohne die Welten zu verlieren
+
+1. Schließ das Spiel.
+2. Lade die neue EXE herunter und starte sie. Die alte kannst du löschen.
+
+Deine Welten und Einstellungen liegen getrennt vom Spiel auf deinem PC. Bei Quadrat-Land ist es egal, in welchem Ordner die EXE liegt oder ob sie „Quadrat-Land (1).exe“ heißt.
+
+- Die Welten liegen im Ordner `%LOCALAPPDATA%\Quadrat-Land`. Lösche ihn nicht, sonst sind sie weg.
+- Für eine Sicherung schließt du das Spiel und kopierst diesen Ordner.
+- Auf einen anderen PC wandern die Welten nicht von selbst mit.
+
+## Rechtliches
+
+© 2026 Gabsis Game Studio. Lizenzen der verwendeten fremden Bausteine: [Quadrat-Land](Lizenzen/Quadrat-Land.txt).
