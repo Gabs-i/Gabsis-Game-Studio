@@ -4,7 +4,7 @@ Hier gibt es meine Spiele für Windows zum Herunterladen. Sie sind kostenlos, un
 
 | Spiel | Version | Download |
 |---|---|---|
-| **Quadrat-Land** | 1.0 | [**Quadrat-Land.exe herunterladen**](https://github.com/Gabs-i/Gabsis-Game-Studio/raw/HEAD/Quadrat-Land/Quadrat-Land.exe) (7 MB) |
+| **Quadrat-Land** | 1.0.1 | [**Quadrat-Land.exe herunterladen**](https://github.com/Gabs-i/Gabsis-Game-Studio/raw/HEAD/Quadrat-Land/Quadrat-Land.exe) (7 MB) |
 
 Neue Fassungen erscheinen hier nur, wenn es ein Update gibt.
 
