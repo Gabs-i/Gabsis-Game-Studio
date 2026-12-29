@@ -47,3 +47,11 @@ Deine Welten und Einstellungen liegen getrennt vom Spiel auf deinem PC. Bei Quad
 ## Rechtliches
 
 © 2026 Gabsis Game Studio. Lizenzen der verwendeten fremden Bausteine: [Quadrat-Land](Quadrat-Land/LIZENZEN.txt).
+
+Quadrat-Land ist kein Produkt von Mojang oder Microsoft und steht in keiner Verbindung zu ihnen.
+
+### Daten an Microsoft
+
+Quadrat-Land zeigt sein Fenster mit Microsoft WebView2. Darin ist Microsoft Defender SmartScreen enthalten. Beide können Daten über die Nutzung an Microsoft senden. Was genau, steht in der [Datenschutzerklärung von Microsoft](https://www.microsoft.com/de-de/privacy/privacystatement).
+
+Das Spiel selbst sendet nichts ins Internet. Nur beim gemeinsamen Spielen tauschen die Computer im selben Heimnetz Spieldaten aus.
