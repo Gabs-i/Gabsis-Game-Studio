@@ -1,0 +1,8 @@
+.env*
+*.log
+.vs/
+.idea/
+Library/
+Saved/
+Intermediate/
+.godot/
