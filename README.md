@@ -67,9 +67,11 @@ Deine Welten und Einstellungen liegen getrennt vom Spiel auf deinem PC. Bei Quad
 - Für eine Sicherung schließt du das Spiel und kopierst diesen Ordner.
 - Auf einen anderen PC wandern die Welten nicht von selbst mit.
 
+Bei Rowan: Under Two Moons liegt der Spielstand im Ordner `%APPDATA%\Godot\app_userdata\Two Moons`. Auch hier ist egal, wo die EXE liegt und wie sie heißt. Lösche den Ordner nicht, und kopiere ihn, wenn du eine Sicherung willst.
+
 ## Rechtliches
 
-© 2026 Gabsis Game Studio. Lizenzen der verwendeten fremden Bausteine: [Quadrat-Land](Quadrat-Land/LIZENZEN.txt).
+© 2026 Gabsis Game Studio. Lizenzen der verwendeten fremden Bausteine: [Quadrat-Land](Quadrat-Land/LIZENZEN.txt). Bei Rowan: Under Two Moons stehen sie im Hauptmenü des Spiels unter „Licences“.
 
 Du darfst die Spiele kostenlos herunterladen und spielen. Verkaufen oder verändert wieder hochladen darfst du sie nicht. Für die fremden Bausteine gelten deren eigene Lizenzen.
 
